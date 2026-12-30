@@ -1,0 +1,6 @@
+{
+  "name": "Boundary Draft",
+  "description": "Real-time multiplayer all-time international cricket squad draft with 300 audited players, fixed-turn WebSocket rooms, deterministic format-specific comparisons, and AI-explained squad analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

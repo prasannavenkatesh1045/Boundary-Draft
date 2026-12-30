@@ -1,0 +1,18 @@
+name = "boundary-draft-realtime"
+main = "worker.ts"
+compatibility_date = "2026-01-15"
+compatibility_flags = ["nodejs_compat"]
+
+[durable_objects]
+bindings = [
+  { name = "DRAFT_ROOM", class_name = "DraftRoom" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["DraftRoom"]
+
+# Optional: configure your allowed frontend origin and dataset URL
+[vars]
+ALLOWED_ORIGIN = "*"
+# DATASET_URL = "https://your-frontend.example.com/assets/aistudio/players_5f649fa6.json"
